@@ -1,0 +1,42 @@
+{
+    "AX": {
+        "center_dac": 6.497999939879758,
+        "center_signal": 58.965764495745105,
+        "high_dac": 6.506537014028055,
+        "high_resolving_power": 1442.7186533334295,
+        "high_signal": 11.11697193792134,
+        "low_dac": 6.489462865731462,
+        "low_resolving_power": 1439.3986533334294,
+        "low_signal": 11.274757551181056,
+        "points": "QM92dkBokjBAz3qgP4fmy0DPfso+8zNAQM+C9T6DF09Az4cfPLaP60DPi0k9AhknQM+PdD49h59Az5OePpmUCkDPl8g/O73tQM+b80AAP+xAz6AdQH6ac0DPpEdAz5W3QM+ockEeRgtAz6ycQXYnRkDPsMZBuu8XQM+08UIF/8JAz7kbQiu1WEDPvUVCUArdQM/BcEJdWzNAz8WaQmRhXUDPycVCZ7/oQM/N70JpjBdAz9IZQmptuEDP1kRCa9wSQM/abkJqxr5Az96YQmqoDEDP4sNCa4zbQM/m7UJq+P5Az+sXQmq4U0DP70JCauYMQM/zbEJqYnZAz/eWQmpPe0DP+8FCasOfQM//60JqXyJA0AQVQmqsw0DQCEBCagKmQNAMakJpm1FA0BCUQmfNXUDQFL9CY+SxQNAY6UJfAS5A0B0UQlK1gUDQIT5CRaB6QNAlaEIxlQFA0CmTQhQmxEDQLb1B24YPQNAx50GQLzRA0DYSQSWltUDQOjxAvJbtQNA+ZkAKn8RA0EKRP42khEDQRrs/AoVyQNBK5T6lerVA0E8QvZkKyEDQUzo9knVpQNBXZD1RND1A0FuPPZQ7uUDQX7m+MXBeQNBj474W+ydA0GgOvaOSKEDQbDg8Ybpq",
+        "resolution": 333.57839197532786
+    },
+    "CDD": {
+        "center_dac": null,
+        "center_signal": null,
+        "high_dac": null,
+        "high_resolving_power": null,
+        "high_signal": null,
+        "low_dac": null,
+        "low_resolving_power": null,
+        "low_signal": null,
+        "points": "QM92drV+h2BAz3qgtX6HYEDPfsq1fodgQM+C9TooZtBAz4cftX6HYEDPi0m1fodgQM+PdDooZtBAz5OeOvzZ3kDPl8i1fodgQM+b8zqohqJAz6AdO1LALEDPpEc7qJ6HQM+ocjw9t15Az6ycPAkDT0DPsMY8cmtyQM+08TyDwCRAz7kbPF1WnUDPvUU8vbl1QM/BcDzIQ+JAz8WaPMhD4kDPycU9EO5GQM/N7zy4dD9Az9IZPL25dUDP1kQ8vbl1QM/abjyjX2ZAz96YPLMvCEDP4sM8wv6rQM/m7T0BHp9Az+sXPOKd80DP70I9A8E7QM/zbDy9uXVAz/eWPQEen0DP+8E83Vi9QM//6zztKGFA0AQVPLMvCEDQCEA8fPXcQNAMajyt6dJA0BCUPN1YvUDQFL88vbl1QNAY6TyopJxA0B0UPJOPxUDQIT48cmtyQNAlaDxn4QdA0CmTO/zxzEDQLb07UsAsQNAx5zooZtBA0DYSOihm0EDQOjw6/NneQNA+ZjooZtBA0EKROihm0EDQRrs6KGbQQNBK5bV+h2BA0E8QtX6HYEDQUzq1fodgQNBXZLV+h2BA0FuPtX6HYEDQX7m1fodgQNBj47V+h2BA0GgOtX6HYEDQbDi1fodg",
+        "resolution": null
+    },
+    "H1": {
+        "center_dac": 6.49803,
+        "center_signal": 1146.4856829833036,
+        "high_dac": 6.506777494989979,
+        "high_resolving_power": 1615.0432686568477,
+        "high_signal": 214.64927848501895,
+        "low_dac": 6.48928250501002,
+        "low_resolving_power": 1686.709359375294,
+        "low_signal": 219.6399130579037,
+        "points": "QM92dkBUP85Az3qgPrkZLUDPfso+lEWtQM+C9Tv5oRZAz4cfvDFyxkDPi0k+M8cLQM+PdD/G4pNAz5OeQJeNrUDPl8hBQp9MQM+b80Ihsx1Az6AdQp5HHUDPpEdDCQnPQM+ockNiBeBAz6ycQ7YpR0DPsMZECuNdQM+08URBWsVAz7kbRG4Of0DPvUVEh9zrQM/BcESMILJAz8WaRI4NIkDPycVEjqtjQM/N70SPItZAz9IZRI9IcEDP1kREj03vQM/abkSPMdBAz96YRI8iAUDP4sNEjyBPQM/m7USPJXdAz+sXRI8FvEDP70JEjwFVQM/zbESPEl1Az/eWRI7370DP+8FEjvpNQM//60SO51ZA0AQVRI7njUDQCEBEjs6TQNAMakSOswdA0BCURI6GB0DQFL9EjXdnQNAY6USL+GVA0B0URIb7n0DQIT5EgSHeQNAlaERwkrRA0CmTRFVQ7EDQLb1EKho1QNAx50PnGglA0DYSQ4VWC0DQOjxDBj2nQNA+ZkIg5clA0EKRQYkgLkDQRrtA924YQNBK5UAtttBA0E8QP4936UDQUzo+EtVRQNBXZD4OeRxA0FuPPJeJlkDQX7k+zyWZQNBj473tPUtA0GgOO6wgE0DQbDg8hClH",
+        "resolution": 333.57839197532786
+    },
+    "fmt": ">ff",
+    "interpolation": "cubic",
+    "reference_detector": "H1",
+    "reference_isotope": "Ar40"
+}
